@@ -588,3 +588,14 @@ Preserving Human Sovereignty Through Intelligent Security
 "In QUENNE-LINUX cybersecurity is not about blocking attacks; it is about preserving sovereignty: intelligence, dignity, and human authority."
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. IMPLEMENTATION PLAN`
+2. `2. TECHNICAL ARCHITECTURE AND IMPLEMENTATION`
+3. `3. TECHNICAL SPECIFICATIONS`
+4. `4. TECHNICAL IMPLEMENTATION`
+5. `5. TECHNICAL WHITEPAPER`
+6. `6. COMPLETE PROJECT PACKAGE`
